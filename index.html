@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <main>
+
+        <div id="card">
+            <h1>Convertitore di temperatura</h1>
+            <p>Inserisci prima un valore numerico e, solo dopo, selezionare il bottone per scegliere se convertirlo
+                il Celsius o Fahrenheit</p>
+
+            <form>
+                <div class="form-valori">
+                    <input id="temperatura" type="text" placeholder="Inserisci temperatura">
+                    <button id="btn-c" type="button" class="btn">°C</button>
+                    <button id="btn-f" type="button" class="btn">°F</button>
+                </div>
+                <div class="form-action">
+                    <button id="btn-converti" type="button" class="btn">Converti</button>
+                    <button id="btn-reset" type="submit" class="btn">Reset</button>
+                </div>
+            </form>
+            <p id="risultato"></p>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
